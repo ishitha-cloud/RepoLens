@@ -58,7 +58,7 @@ RepoLens/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/RepoLens.git
+git clone https://github.com/ishitha-cloud!/RepoLens.git
 ```
 
 **2. Open the project folder**
