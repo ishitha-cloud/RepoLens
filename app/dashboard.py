@@ -2,14 +2,14 @@
 import streamlit as st
 from urllib.parse import urlparse
 
-from app.github_api import (
+from github_api import (
     get_repository_data,
     get_repository_contents,
     get_repository_languages,
     get_repository_tree
 )
 
-from app.analyzer import (
+from analyzer import (
     analyze_repository,
     calculate_health_score,
     generate_recommendations
