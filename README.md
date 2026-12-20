@@ -1,5 +1,11 @@
 #  RepoLens – GitHub Repository Health Analyzer
 
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red)
+![GitHub API](https://img.shields.io/badge/API-GitHub-black)
+![Status](https://img.shields.io/badge/Status-Active-success)
+
+
 **Analyze. Evaluate. Improve.**
 
 RepoLens is a Python-based tool that analyzes public GitHub repositories, evaluates their basic development practices, calculates a repository health score and generates improvement recommendations.
